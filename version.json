@@ -17,3 +17,25 @@
   ]
     
 }
+
+
+
+
+
+
+
+
+
+   "notes": {
+   "v1.2" [
+    "Much smoother UI",
+    "New condensed and view toggles",
+    "New save button when editing manually",
+    "Now displays current Adobe Software versions",
+    "Taller online computer viewer window",
+    "Moved to Synology Server",
+    "New Global Settings to control all agents",
+    "View Only Mode",
+    "UI Improvements",
+    "Bug fixes"
+  ]
