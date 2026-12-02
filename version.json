@@ -1,32 +1,40 @@
 {
   "version": "1.3",
-  "build": 3,
+  "build": 4,
   "downloadURL": "https://raw.githubusercontent.com/ShineTools1333/ShineInventory/main/Shine%20Inventory.zip",
- "changelog": {
-    "v1.3": [
-      "Changed Directory."
-
-    ],
-
-    "v1.2": [
-    "Much smoother UI",
-    "New condensed and view toggles",
-    "New save button when editing manually",
-    "Now displays current Adobe Software versions",
-    "Taller online computer viewer window",
-    "Moved to Synology Server",
-    "New Global Settings to control all agents",
-    "View Only Mode",
-    "UI Improvements",
-    "Bug fixes"
-    ],
-    "v1.0": [
-      "Initial Release."
-    ]
-  }
-    
+  "notes": [
+    "Fixed the shared ShineInventory folder path and improved SMB mount detection."
+  ],
+  "releaseHistory": [
+    {
+      "version": "1.3",
+      "notes": [
+        "Fixed the shared ShineInventory folder path and improved SMB mount detection."
+      ]
+    },
+    {
+      "version": "1.2",
+      "notes": [
+        "Much smoother UI",
+        "New condensed and view toggles",
+        "New save button when editing manually",
+        "Now displays current Adobe Software versions",
+        "Taller online computer viewer window",
+        "Moved to Synology Server",
+        "New Global Settings to control all agents",
+        "View Only Mode",
+        "UI Improvements",
+        "Bug fixes"
+      ]
+    },
+    {
+      "version": "1.0",
+      "notes": [
+        "Initial Release."
+      ]
+    }
+  ]
 }
-
 
 
 
